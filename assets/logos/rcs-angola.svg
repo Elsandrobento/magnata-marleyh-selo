@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 88" role="img" aria-label="RCS Angola">
+  <g transform="translate(20, 20)">
+    <polygon points="24,2 45,14 45,38 24,50 3,38 3,14" fill="#0F2942"/>
+    <polygon points="24,9 38,17.5 38,34.5 24,43 10,34.5 10,17.5" fill="none" stroke="#E05328" stroke-width="2.4"/>
+    <circle cx="24" cy="26" r="5" fill="#FFFFFF"/>
+  </g>
+  <text x="78" y="45" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="2" fill="#0F2942">RCS</text>
+  <text x="143" y="45" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="400" letter-spacing="1.5" fill="#E05328">ANGOLA</text>
+  <text x="79" y="61" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="2.2" fill="#5B6470">TECNOLOGIA &amp; SOLUÇÕES</text>
+</svg>

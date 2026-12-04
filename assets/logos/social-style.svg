@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 88" role="img" aria-label="Social Style">
+  <g transform="translate(130, 44)" text-anchor="middle">
+    <!-- Refined editorial frame lines -->
+    <line x1="-88" y1="-22" x2="88" y2="-22" stroke="#B8944C" stroke-width="1"/>
+    <line x1="-88" y1="22" x2="88" y2="22" stroke="#B8944C" stroke-width="1"/>
+    <text y="5" font-family="'Cormorant Garamond', Georgia, serif" font-size="27" font-weight="600" letter-spacing="3.2" fill="#181615">SOCIAL STYLE</text>
+    <text y="16" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="7.5" font-weight="600" letter-spacing="3.8" fill="#8C6D32">IMAGEM &amp; ESTILO</text>
+  </g>
+</svg>

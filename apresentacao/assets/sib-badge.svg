@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 72" role="img" aria-label="SIB 2026 — Summit Internacional de Branding">
+  <!-- Geometric twin peaks inspired by SIB 2026 official mark (#1d299d & #ff561b) -->
+  <g transform="translate(8, 12)">
+    <polygon points="0,42 18,10 34,42" fill="#1D299D"/>
+    <polygon points="18,42 36,6 54,42" fill="#FF561B"/>
+    <polygon points="18,42 26,26 34,42" fill="#E77628" opacity="0.9"/>
+  </g>
+  <text x="74" y="29" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="2.4" fill="#F8F5EE">SUMMIT</text>
+  <text x="74" y="43" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="8.2" font-weight="600" letter-spacing="1.8" fill="#FF914D">INTERNACIONAL DE BRANDING</text>
+  <text x="74" y="56" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="7.5" font-weight="500" letter-spacing="1.4" fill="#C2BAB0">O FUTURO DAS MARCAS · ANGOLA 2026</text>
+</svg>

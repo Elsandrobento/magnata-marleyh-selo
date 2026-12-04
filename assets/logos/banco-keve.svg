@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 88" role="img" aria-label="Banco Keve">
+  <defs>
+    <linearGradient id="keveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#008C6A"/>
+      <stop offset="100%" stop-color="#005596"/>
+    </linearGradient>
+  </defs>
+  <!-- Geometric emblem -->
+  <g transform="translate(22, 18)">
+    <rect x="0" y="4" width="44" height="44" rx="10" fill="url(#keveGrad)"/>
+    <path d="M13 13v26M13 26l16-13M19 23l11 16" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="33" cy="14" r="2.6" fill="#6BE0B8"/>
+  </g>
+  <!-- Typography -->
+  <text x="80" y="41" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.5" fill="#005596">BANCO</text>
+  <text x="79" y="65" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="1.5" fill="#007D63">KEVE</text>
+</svg>
